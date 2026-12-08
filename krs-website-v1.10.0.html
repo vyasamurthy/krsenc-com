@@ -956,6 +956,94 @@ input[type=range]{width:100%;accent-color:var(--navy)}
   .ro-r{grid-template-columns:1fr}.ro-r .t{text-align:left}
 }
 
+/* ===== v1.10 ===== */
+.bk-h6{font:500 10.5px/1 var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+/* plan book */
+.pb{background:var(--paper2)}
+.pb-g{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+.pb-c{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.pb-c:hover{transform:translateY(-4px);box-shadow:0 18px 34px -22px rgba(28,43,79,.55)}
+.pb-c svg{display:block;width:100%;height:auto;background:#F6F3ED;border-bottom:1px solid var(--line)}
+.pb-b{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pb-b .sz{font:500 11px/1 var(--fm);letter-spacing:.08em;color:var(--ochre-d)}
+.pb-b h4{font:400 19px/1.2 var(--fd);color:var(--navy)}
+.pb-b p{font-size:13.5px;color:var(--slate)}
+.pb-k{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font:400 12px/1.35 var(--fm);color:#2A3142;border-top:1px solid #EEE8DC;padding-top:8px;margin-top:auto}
+.pb-k span:nth-child(odd){color:var(--slate)}
+.pb-c button{margin:0 14px 14px;font:500 12px/1 var(--fm);padding:10px;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;transition:.2s}
+.pb-c button:hover{background:var(--navy);color:#fff}
+.pb-n{margin-top:16px;font-size:13px;color:var(--slate);max-width:90ch}
+/* cloudburst */
+.cb{background:#101827;color:#C9CDD6}
+.cb h2{color:#fff}.cb h2 em{color:var(--ochre-l)}.cb .lede{color:#AEB4C2}.cb .eyebrow{color:var(--ochre-l)}
+.cb-g{display:grid;grid-template-columns:330px 1fr;gap:40px;margin-top:40px;align-items:start}
+.cb-in{display:flex;flex-direction:column;gap:20px}
+.cb-in .chips button{background:#18213A;color:#C9CDD6;border-color:#2A3550;text-align:left;line-height:1.35}
+.cb-in .chips button.on{background:var(--ochre);border-color:var(--ochre);color:#101827}
+.cb-in .chips.col{flex-direction:column}
+.cb-in label.sl{display:flex;justify-content:space-between;font:500 10.5px/1 var(--fm);letter-spacing:.1em;text-transform:uppercase;color:#8E97AB;margin-bottom:8px}
+.cb-in label.sl b{color:#fff}
+.cb-in input[type=range]{width:100%;accent-color:var(--ochre)}
+.cb-in .bk-h6{color:#8E97AB;margin-bottom:8px}
+.cb-v svg{width:100%;height:auto;display:block;border:1px solid #2A3550;background:#0D1422}
+.cb-k{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #2A3550;border-top:0}
+.cb-k div{padding:12px 14px;border-right:1px solid #2A3550}.cb-k div:last-child{border-right:0}
+.cb-k b{display:block;font:400 26px/1 var(--fd);color:#fff;margin-bottom:6px}
+.cb-k span{font:500 10px/1.3 var(--fm);letter-spacing:.08em;text-transform:uppercase;color:#8E97AB}
+.cb-k .bad b{color:#E98B6A}.cb-k .good b{color:#7FC3A0}
+.cb-do{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.cb-do div{font-size:14px;color:#C9CDD6;padding-left:16px;position:relative}
+.cb-do div:before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;background:var(--ochre)}
+.cb-do b{color:#fff;font-weight:500}
+.cb-n{margin-top:14px;font-size:12.5px;color:#7D869A}
+@keyframes cbRain{from{transform:translateY(-40px)}to{transform:translateY(40px)}}
+.cb-rain line{animation:cbRain .5s linear infinite}
+.cb-w{transition:y .9s cubic-bezier(.2,.7,.2,1),height .9s cubic-bezier(.2,.7,.2,1)}
+/* decades */
+.dc10-g{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:40px;align-items:start}
+.dc10-v svg{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line)}
+.dc10-yr{display:flex;align-items:center;gap:14px;margin-top:14px}
+.dc10-yr input{flex:1;accent-color:var(--navy)}
+.dc10-yr b{font:400 30px/1 var(--fd);color:var(--navy);min-width:110px}
+.dc10-ev{margin-top:10px;min-height:46px;font-size:15px;color:#2A3142}
+.dc10-ev em{font-style:normal;color:var(--ochre-d);font:500 11px/1 var(--fm);letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px}
+.dc10-pr{border-top:1px solid var(--line);margin-top:14px}
+.dc10-p{display:grid;grid-template-columns:1fr 120px 120px;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.dc10-p b{font-weight:500;color:var(--ink);display:block}.dc10-p small{color:var(--slate);font-size:12.5px}
+.dc10-p .n{font:500 11px/1.4 var(--fm);color:var(--ok)}.dc10-p .l{font:500 11px/1.4 var(--fm);color:var(--brick)}
+.dc10-p.h{font:500 10px/1 var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--slate);padding:10px 0}
+.dc10-p.off{opacity:.35}
+/* care clock */
+.cc{background:var(--paper)}
+.cc-g{display:grid;grid-template-columns:400px 1fr;gap:48px;margin-top:40px;align-items:start}
+.cc-ring svg{width:100%;height:auto;display:block}
+.cc-l{border-top:1px solid var(--line)}
+.cc-i{display:grid;grid-template-columns:96px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cc-i .d{font:500 11px/1.3 var(--fm);color:var(--ochre-d);letter-spacing:.04em}
+.cc-i b{font-weight:500;color:var(--ink);font-size:15px;display:block}.cc-i small{font-size:13px;color:var(--slate)}
+.cc-i .t{font:500 10px/1 var(--fm);letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border:1px solid var(--line);color:var(--slate);white-space:nowrap}
+.cc-top{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.cc-top select{font:500 13px/1 var(--fm);padding:9px 10px;border:1px solid var(--line);background:#fff}
+/* wall facts */
+.wf{margin-top:18px;border:1px solid var(--line);background:#fff}
+.wf div{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;border-bottom:1px solid #EEE8DC;font-size:13px}
+.wf div:last-child{border-bottom:0}
+.wf span{padding:8px 10px}.wf .hd span{font:500 10px/1.2 var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.wf .on{background:#EAF2EC;color:var(--ok);font-weight:500}
+@media (max-width:1100px){.pb-g{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:980px){
+  .cb-g,.dc10-g,.cc-g{grid-template-columns:1fr}.cc-ring{max-width:360px;margin:0 auto}
+  .cb-k{grid-template-columns:1fr 1fr}.cb-k div:nth-child(2){border-right:0}.cb-k div:nth-child(-n+2){border-bottom:1px solid #2A3550}
+}
+@media (max-width:680px){
+  .pb-g{grid-template-columns:1fr 1fr}.cb-do{grid-template-columns:1fr}
+}
+@media (max-width:560px){.pb-g{grid-template-columns:1fr}
+  .dc10-p{grid-template-columns:1fr 1fr}.dc10-p>div:first-child{grid-column:1/3}
+  .cc-i{grid-template-columns:80px 1fr}.cc-i .t{grid-column:2;justify-self:start}
+  .wf div{grid-template-columns:1fr 1fr 1fr 1fr;font-size:11.5px}
+}
+
 /* responsive */
 @media (max-width:1020px){
   .pv-g{grid-template-columns:1fr 1fr}.pv-g>*:nth-child(3){grid-column:1/-1;border-left:0;border-top:1px solid #2A3550}
@@ -1424,6 +1512,24 @@ input[type=range]{width:100%;accent-color:var(--navy)}
   </div>
 </section>
 
+<!-- CARE CLOCK -->
+<section class="cc" id="care">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">After the keys</div>
+      <h2>Most monsoon leaks start as a terrace outlet blocked with dry-season leaves. <em>Your house keeps its own calendar.</em></h2>
+      <p class="lede">Bengaluru's year has a rhythm: a hot, dusty March, pre-monsoon storms from late April, two monsoons and dry winters. The Home Passport carries a care calendar tuned to it, starting from your handover month.</p>
+    </div>
+    <div class="cc-g">
+      <div class="cc-ring reveal d2"><svg id="ccSvg" viewBox="0 0 400 404" role="img" aria-label="Twelve-month ring of home care tasks."></svg></div>
+      <div class="reveal d3">
+        <div class="cc-top"><span class="bk-h6">Handover in</span><select id="ccHo" aria-label="Handover month"></select><button class="jr-try" id="ccIcs" style="margin:0;border:0;border-bottom:1px solid var(--ochre);background:none">Add two years of reminders to my calendar &rarr;</button></div>
+        <div class="cc-l" id="ccL"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- X-RAY -->
 <section class="xray" id="xray">
   <div class="wrap">
@@ -1466,6 +1572,19 @@ input[type=range]{width:100%;accent-color:var(--navy)}
     </div>
     <div class="filters reveal" id="filters"></div>
     <div class="grid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- PLAN BOOK -->
+<section class="pb" id="planbook">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">The KRS plan book</div>
+      <h2>Bengaluru sites come in a handful of sizes. <em>Start from a plan already worked out for yours.</em></h2>
+      <p class="lede">A blank sheet costs weeks of back and forth on a 30 &times; 40. These starting plans are drawn to the standard layout plot sizes, with parking, floor area and rainwater storage already checked against the city's rules. Pick one and it loads into the plot planner, the timeline and your brief.</p>
+    </div>
+    <div class="pb-g reveal d2" id="pbG"></div>
+    <p class="pb-n">Illustrative starting plans. Floor area uses a floor area ratio of 1.75 and up to 65% ground coverage, typical for residential plots of this size on roads under 9 m. Parking stilts are shown outside floor area. Setbacks, height and floor area for your plot are confirmed against your khata, road width and the current zonal regulations before drawings are submitted.</p>
   </div>
 </section>
 
@@ -1518,6 +1637,61 @@ input[type=range]{width:100%;accent-color:var(--navy)}
         <div class="co2-big"><span id="coSave">0%</span><small>Lower than the conventional mix</small></div>
         <div class="stack" id="coStack"></div>
         <p class="pl-note" style="margin-top:16px">Indicative thumb rules for structure and walls only (about 20 kg cement and 4 kg steel per sq ft of built-up area, with typical published emission factors). For a GRIHA or IGBC submission, a full life-cycle assessment with verified product data is needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOUDBURST -->
+<section class="cb" id="cloudburst">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">The cloudburst test</div>
+      <h2>Bengaluru doesn't flood for weeks. It floods in one night. <em>Test your plot against the city's worst nights first.</em></h2>
+      <p class="lede">The city recorded 111 mm on a single June night in 2024 and 131.6 mm in a day in September 2022. Most flooded homes were built with a plinth that looked high enough on a dry day. Drop a real Bengaluru storm on your plot and see where the water stops.</p>
+    </div>
+    <div class="cb-g">
+      <div class="cb-in reveal d2">
+        <div><div class="bk-h6">The storm</div><div class="chips col" id="cbStorm"></div></div>
+        <div><label class="sl">Floor level above the road <b id="cbPlV"></b></label><input type="range" id="cbPl" min="15" max="90" step="5" value="30"></div>
+        <div><div class="bk-h6">Storm drain on your road</div><div class="chips" id="cbDr"><button data-v="45">Clear</button><button data-v="30" class="on">Partly silted</button><button data-v="15">Blocked</button></div></div>
+        <div><div class="bk-h6">Your street sits</div><div class="chips" id="cbLow"><button data-v="1" class="on">Level</button><button data-v="1.6">Low, near a lake or valley</button></div></div>
+        <label class="tog" style="color:#C9CDD6"><input type="checkbox" id="cbRwh" checked> Rainwater harvesting to the city's sizing</label>
+      </div>
+      <div class="cb-v reveal d3">
+        <svg id="cbSvg" viewBox="0 0 800 360" role="img" aria-label="Section through road, compound and house showing flood level against floor level."></svg>
+        <div class="cb-k">
+          <div id="cbK1"><b>-</b><span>Water on the road</span></div>
+          <div id="cbK2"><b>-</b><span>Your floor</span></div>
+          <div id="cbK3"><b>-</b><span>From your roof</span></div>
+          <div id="cbK4"><b>-</b><span>Kept in the sump</span></div>
+        </div>
+        <div class="cb-do" id="cbDo"></div>
+        <p class="cb-n">Storm totals are recorded figures from the India Meteorological Department and the state disaster monitoring centre. Street flood depth is an illustrative model; real depth depends on your layout's levels and drains, which we survey at the first visit. Rainwater storage follows the water board's published norm of 60 litres per square metre of roof and 30 per square metre of paved open space; confirm the norm in force at sanction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DECADES -->
+<section id="decades">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">A house for every decade</div>
+      <h2>Parents move in. Children leave. A floor goes up. <em>The decisions that make it easy are made before the first pour.</em></h2>
+      <p class="lede">In Bengaluru families, a house rarely stays the size it was built. Adding a floor to columns that were never designed for it, or a lift to a stair with no room, costs far more later than it does on day one. Pick what might happen and slide through thirty years.</p>
+    </div>
+    <div class="dc10-g">
+      <div class="dc10-v reveal d2">
+        <svg id="dcSvg" viewBox="0 0 520 400" role="img" aria-label="Elevation of the house changing over thirty years."></svg>
+        <div class="dc10-yr"><b id="dcYrV">Year 0</b><input type="range" id="dcYr" min="0" max="30" value="0" aria-label="Year"><button class="jr-try" id="dcPlay" style="margin:0;border:0;border-bottom:1px solid var(--ochre);background:none">Play</button></div>
+        <div class="dc10-ev" id="dcEv"></div>
+      </div>
+      <div class="reveal d3">
+        <div class="bk-h6" style="margin-bottom:10px">What might happen</div>
+        <div class="chips" id="dcOpt"><button data-k="par" class="on">Parents move in</button><button data-k="rent" class="on">Rent out a floor</button><button data-k="add" class="on">Add a floor later</button><button data-k="lift">Fit a lift later</button><button data-k="wfh">Work from home</button></div>
+        <div class="dc10-pr" id="dcPr"></div>
+        <p class="pl-note" style="margin-top:12px">Relative effort, not quotes. Whether a further floor is permitted depends on your plot, road width and zonal regulations at the time.</p>
       </div>
     </div>
   </div>
@@ -1686,7 +1860,7 @@ input[type=range]{width:100%;accent-color:var(--navy)}
       <a href="https://www.google.com/maps/search/?api=1&amp;query=Krishna+Kamala+Enclave+Uttarahalli+Bengaluru+560061" target="_blank" rel="noopener"><span>Office</span><b>#52, &ldquo;Ahobala&rdquo;, Krishna Kamala Enclave, Uttarahalli, Bengaluru 560 061</b></a>
     </div>
   </div>
-  <div class="foot"><div class="wrap"><span>&copy; 2026 KRS Engineers and Contractors &middot; Turnkey construction &middot; Engineering &middot; Interiors</span><span>v1.9.0</span></div></div>
+  <div class="foot"><div class="wrap"><span>&copy; 2026 KRS Engineers and Contractors &middot; Turnkey construction &middot; Engineering &middot; Interiors</span><span>v1.10.0</span></div></div>
 </footer>
 
 <a class="wa" id="waFloat" href="https://wa.me/919845134986?text=Hello%20KRS%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp KRS</a>
@@ -2977,6 +3151,167 @@ function ddRender(){
   function filt(){var q=$('#faqQ').value.trim().toLowerCase(),n=0;$$('details',L).forEach(function(d){var m=!q||d.textContent.toLowerCase().indexOf(q)>-1;d.style.display=m?'':'none';if(m)n++;if(q&&m)d.open=true});$('#faqN').textContent=q?n+' of '+FAQ.length+' questions':FAQ.length+' questions'}
   $('#faqQ').addEventListener('input',filt);filt();
 })();
+
+/* ---------- v1.10: shared ---------- */
+function v10Floor(A,fl,st){var hf=st?fl:fl+1;return Math.floor(Math.min(.65*A,1.75*A/hf)/10)*10}
+function v10Ics(name,ev){
+  function f(d){return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')}
+  var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//KRS Engineers and Contractors//'+name+'//EN','CALSCALE:GREGORIAN'];
+  ev.forEach(function(r,i){var e=new Date(r.d.getTime()+864e5);L.push('BEGIN:VEVENT','UID:krs-'+name+'-'+i+'-'+f(r.d)+'@krsenc.com','DTSTAMP:'+f(new Date())+'T000000Z','DTSTART;VALUE=DATE:'+f(r.d),'DTEND;VALUE=DATE:'+f(e),'SUMMARY:'+r.s,'DESCRIPTION:'+r.x,'END:VEVENT')});
+  L.push('END:VCALENDAR');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));a.download='krs-'+name+'.ics';document.body.appendChild(a);a.click();a.remove();
+}
+
+/* ---------- v1.10: plan book ---------- */
+var PB=[
+ {w:30,d:40,fl:3,st:1,n:'Owner floor over two rentals',p:'Stilt parking, two rental 2 BHKs, and the owner\'s home on top with the terrace.',u:'3 homes'},
+ {w:30,d:40,fl:1,st:0,n:'Family home with a terrace garden',p:'Living, kitchen and a parents\' bedroom on the ground floor; three bedrooms above.',u:'1 home'},
+ {w:30,d:50,fl:3,st:1,n:'Duplex over a rental',p:'Stilt parking, one rental 2 BHK, and an owner duplex across the top two floors.',u:'2 homes'},
+ {w:40,d:60,fl:2,st:0,n:'Three generations, three floors',p:'Parents on the ground floor, the family above, a home office and guest room on top.',u:'1 home'},
+ {w:50,d:80,fl:1,st:0,n:'Courtyard house',p:'An open-to-sky courtyard for light and cross-breeze, five bedrooms over two floors.',u:'1 home'}
+];
+(function(){
+  var g=$('#pbG');
+  g.innerHTML=PB.map(function(p,i){
+    var A=p.w*p.d,pf=v10Floor(A,p.fl,p.st),hf=p.st?p.fl:p.fl+1,bua=pf*hf,roof=pf*.0929,pav=(A-pf)*.0929*.6,sump=Math.round((roof*60+pav*30)/500)*500;
+    var bw=Math.min(150,p.w*3.4),x0=100-bw/2,fh=Math.min(20,96/(p.fl+1)),s='<line x1="10" y1="120" x2="190" y2="120" stroke="#8F8676" stroke-width="1.5"/>';
+    for(var f=0;f<=p.fl;f++){var y=120-(f+1)*fh,stil=p.st&&f===0;
+      s+='<rect x="'+x0+'" y="'+y+'" width="'+bw+'" height="'+fh+'" fill="'+(stil?'none':(f===p.fl&&p.st?'#E3B061':'#FBFAF7'))+'" stroke="#1C2B4F" stroke-width="1.2"/>';
+      if(stil){for(var c=0;c<4;c++){var cx=x0+4+c*(bw-8)/3;s+='<line x1="'+cx+'" y1="'+y+'" x2="'+cx+'" y2="120" stroke="#1C2B4F" stroke-width="2.4"/>'}s+='<text x="100" y="'+(y+fh/2+3.5)+'" text-anchor="middle" font-family="IBM Plex Mono" font-size="8.5" fill="#5B6274">PARKING</text>'}
+      else for(var wn=0;wn<3;wn++)s+='<rect x="'+(x0+bw*(.16+wn*.27))+'" y="'+(y+fh*.3)+'" width="'+bw*.14+'" height="'+fh*.42+'" fill="#C9D3E3"/>';}
+    s+='<text x="10" y="'+(130)+'" font-family="IBM Plex Mono" font-size="8.5" fill="#8F8676">'+p.w+' FT FRONTAGE</text>';
+    return '<div class="pb-c"><svg viewBox="0 0 200 136">'+s+'</svg><div class="pb-b"><span class="sz">'+p.w+' &times; '+p.d+' &middot; '+(p.st?'STILT + ':'G + ')+p.fl+'</span><h4>'+p.n+'</h4><p>'+p.p+'</p>'+
+      '<div class="pb-k"><span>Per floor</span><span>'+pf.toLocaleString('en-IN')+' sq ft</span><span>Built-up</span><span>'+bua.toLocaleString('en-IN')+' sq ft</span><span>Floor area ratio</span><span>'+(bua/A).toFixed(2)+'</span><span>Rain storage</span><span>'+sump.toLocaleString('en-IN')+' L</span><span>Homes</span><span>'+p.u+'</span></div></div>'+
+      '<button data-i="'+i+'">Start from this plan &rarr;</button></div>'}).join('');
+  $$('button',g).forEach(function(b){b.addEventListener('click',function(){var p=PB[+b.dataset.i];
+    var sb=$$('#plSize button').filter(function(x){return +x.dataset.w===p.w&&+x.dataset.d===p.d})[0];if(sb)sb.click();
+    var r=$('#plFl');r.value=p.fl;r.dispatchEvent(new Event('input'));
+    var tag='Starting plan: '+p.w+' x '+p.d+', '+p.n+(p.st?' (stilt + '+p.fl+')':'');B.notes=(B.notes||'').split('\n').filter(function(l){return l.indexOf('Starting plan:')!==0}).concat([tag]).filter(Boolean).join('\n');var nt=$('#notes');if(nt)nt.value=B.notes;
+    document.getElementById('planner').scrollIntoView({behavior:RM?'auto':'smooth'})})});
+})();
+
+/* ---------- v1.10: cloudburst ---------- */
+var CBS=[['A heavy monsoon evening',60,'Happens several times most years'],['2 June 2024',111.1,'Wettest June day on record'],['4 to 5 September 2022',131.6,'Wettest September day since 2014'],['One May night at Kengeri',132,'Recorded next door to Uttarahalli'],['12 September 1988',177.6,'Wettest day on record']];
+var CB={mm:111.1,dr:30,low:1};
+(function(){
+  $('#cbStorm').innerHTML=CBS.map(function(s,i){return '<button data-i="'+i+'"'+(i===1?' class="on"':'')+'><b style="font-weight:500">'+s[0]+' &middot; '+s[1]+' mm</b><br><span style="opacity:.75">'+s[2]+'</span></button>'}).join('');
+  function grp(id,fn){$$('#'+id+' button').forEach(function(b){b.addEventListener('click',function(){$$('#'+id+' button').forEach(function(x){x.classList.toggle('on',x===b)});fn(b);cbRender()})})}
+  grp('cbStorm',function(b){CB.mm=CBS[+b.dataset.i][1]});grp('cbDr',function(b){CB.dr=+b.dataset.v});grp('cbLow',function(b){CB.low=+b.dataset.v});
+  $('#cbPl').addEventListener('input',cbRender);$('#cbRwh').addEventListener('change',cbRender);
+})();
+function cbRender(){
+  var p=+$('#cbPl').value,dc=Math.round(Math.max(0,(CB.mm-CB.dr))*.55*CB.low),A=PL.w*PL.d,pf=v10Floor(A,PL.fl,0),roof=pf*.0929,pav=(A-pf)*.0929*.6;
+  var rw=$('#cbRwh').checked,cap=Math.round((roof*60+pav*30)/100)*100,fromRoof=Math.round(roof*CB.mm/100)*100,kept=rw?Math.min(cap,fromRoof):0,wet=dc>p,rec=Math.max(45,Math.ceil((dc+15)/5)*5);
+  $('#cbPlV').textContent=p+' cm';
+  var S=1.25,G=245,s='';
+  s+='<g class="cb-rain" stroke="#5E7BA6" stroke-width="1" opacity=".55">';var n=Math.round(CB.mm/2.2);for(var i=0;i<n;i++){var x=(i*97)%800,y=(i*53)%120+10;s+='<line x1="'+x+'" y1="'+y+'" x2="'+(x-4)+'" y2="'+(y+14)+'" style="animation-delay:-'+((i%7)/14)+'s"/>'}s+='</g>';
+  s+='<rect x="0" y="'+G+'" width="250" height="95" fill="#1B2335"/><rect x="250" y="'+G+'" width="28" height="40" fill="#0D1422" stroke="#3A4766"/><rect x="278" y="'+(G-14)+'" width="10" height="'+(14+95)+'" fill="#3A4766"/>';
+  s+='<rect x="288" y="'+(G-4)+'" width="512" height="99" fill="#2A2A24"/>';
+  var py=G-p*S;s+='<rect x="380" y="'+py+'" width="340" height="'+(G-py+4)+'" fill="#6B5E4B"/><rect x="380" y="'+(py-112)+'" width="340" height="112" fill="#F3F0EA" stroke="#C98A2B"/><rect x="372" y="'+(py-122)+'" width="356" height="10" fill="#C98A2B"/>';
+  s+='<rect x="530" y="'+(py-82)+'" width="44" height="82" fill="#1C2B4F"/>';
+  s+='<rect x="300" y="'+(G+10)+'" width="64" height="58" fill="none" stroke="#8E97AB" stroke-dasharray="3 3"/>';var fl=cap?kept/cap:0;s+='<rect x="301" y="'+(G+68-57*fl)+'" width="62" height="'+(57*fl)+'" fill="#2E6A9E" class="cb-w"/><text x="332" y="'+(G+84)+'" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#8E97AB">SUMP</text>';
+  s+='<rect x="742" y="'+(G+4)+'" width="24" height="84" fill="none" stroke="#8E97AB" stroke-dasharray="3 3"/><text x="754" y="'+(G+100)+'" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#8E97AB">RECHARGE</text>';
+  var wy=G-dc*S;s+='<rect x="0" y="'+wy+'" width="'+(wet?800:380)+'" height="'+(G-wy)+'" fill="#2E6A9E" opacity=".55" class="cb-w"/>';
+  if(!wet&&dc>0)s+='<rect x="720" y="'+wy+'" width="80" height="'+(G-wy)+'" fill="#2E6A9E" opacity=".55" class="cb-w"/>';
+  s+='<line x1="0" y1="'+wy+'" x2="800" y2="'+wy+'" stroke="#7FB0E0" stroke-dasharray="5 4"/><text x="10" y="'+(wy-6)+'" font-family="IBM Plex Mono" font-size="11" fill="#9CC3EA">FLOOD LEVEL +'+dc+' CM</text>';
+  s+='<line x1="380" y1="'+py+'" x2="790" y2="'+py+'" stroke="'+(wet?'#E98B6A':'#7FC3A0')+'" stroke-width="1.5"/><text x="790" y="'+(py-6)+'" text-anchor="end" font-family="IBM Plex Mono" font-size="11" fill="'+(wet?'#E98B6A':'#7FC3A0')+'">FLOOR +'+p+' CM</text>';
+  s+='<text x="10" y="'+(G+20)+'" font-family="IBM Plex Mono" font-size="10" fill="#8E97AB">ROAD</text><text x="252" y="'+(G+54)+'" font-family="IBM Plex Mono" font-size="10" fill="#8E97AB">DRAIN</text>';
+  $('#cbSvg').innerHTML=s;
+  function k(id,v,c){var e=$('#'+id);e.className=c||'';e.querySelector('b').textContent=v}
+  k('cbK1',dc+' cm',dc>20?'bad':'');k('cbK2',p+' cm',wet?'bad':'good');k('cbK3',fromRoof.toLocaleString('en-IN')+' L');k('cbK4',rw?kept.toLocaleString('en-IN')+' L':'None',rw?'good':'bad');
+  var days=Math.round(kept/540);
+  var d=[
+    wet?'<b>Water enters the house by '+(dc-p)+' cm.</b> Raise the floor to at least '+rec+' cm above the road for this storm.':'<b>Your floor clears this storm by '+(p-dc)+' cm.</b> We keep at least 15 cm of margin above the worst night you plan for.',
+    '<b>A non-return valve on the sewer line.</b> When the street main backs up, water rises through the lowest drain in the house first.',
+    '<b>A hump at the gate and a yard that falls away from the house,</b> so road water stops at the compound.',
+    '<b>Sump lid and chambers above flood level,</b> so storm water never reaches drinking-water storage.',
+    rw?'<b>A '+cap.toLocaleString('en-IN')+' litre sump plus a recharge well,</b> sized to the water board norm. This storm alone fills it with about '+days+' days of water for a family of four.':'<b>Rainwater harvesting is mandatory</b> for a new home on a site of 1,200 sq ft or more in Bengaluru. Without it, all '+fromRoof.toLocaleString('en-IN')+' litres go to the street drain.',
+    '<b>Plinth fill compacted in layers and a damp-proof course,</b> so a flooded yard doesn\'t wick up into the walls.'
+  ];
+  $('#cbDo').innerHTML=d.map(function(x){return '<div>'+x+'</div>'}).join('');
+}
+
+/* ---------- v1.10: decades ---------- */
+var DO={par:1,rent:1,add:1,lift:0,wfh:0},DY=0,dcT=null;
+var DEV=[[0,null,'You move in.'],[2,'wfh','Work from home becomes permanent. One room needs quiet, its own power circuit and data.'],[4,'par','Parents move in. They need the ground floor and a bathroom without a step.'],[8,'rent','A floor is let out. It needs its own entrance, stair and meters.'],[14,'add','The children want their own space. A floor goes up.'],[22,'lift','The stairs are getting harder. A lift goes in.'],[30,null,'Thirty years on, the house still fits the family.']];
+var DPR=[['add','Footings and columns sized for one more floor','The stair continues to the roof','A little more structure','Strengthen or rebuild columns'],
+ ['lift','A lift shaft and pit kept beside the stair','Used as storage until then','Floor area only','Cut every slab'],
+ ['par','A ground-floor bedroom with a step-free bathroom','Wide doors, blocking for grab rails','Little extra','Rebuild the bathroom'],
+ ['rent','A separate entrance, stair and meters for one floor','Own water line and electricity meter','A second stair','Often no room left'],
+ ['wfh','A study with its own power circuit and data','Conduits to every room','Conduits only','Chase walls and replaster'],
+ [null,'A solar-ready terrace','Conduits and mounting points before waterproofing','Conduits only','Drill a waterproofed terrace']];
+(function(){
+  $$('#dcOpt button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;DO[k]=DO[k]?0:1;b.classList.toggle('on',!!DO[k]);dcRender()})});
+  $('#dcYr').addEventListener('input',function(){DY=+this.value;dcRender()});
+  $('#dcPlay').addEventListener('click',function(){if(dcT){clearInterval(dcT);dcT=null;this.textContent='Play';return}this.textContent='Pause';if(DY>=30)DY=0;var me=this;dcT=setInterval(function(){DY++;$('#dcYr').value=DY;dcRender();if(DY>=30){clearInterval(dcT);dcT=null;me.textContent='Play'}},RM?20:260)});
+})();
+function dcRender(){
+  var base=Math.max(1,PL.fl)+1,y=DY,add=DO.add&&y>=14,lift=DO.lift&&y>=22,rent=DO.rent&&y>=8&&base>=2,par=DO.par&&y>=4,wfh=DO.wfh&&y>=2;
+  var tot=base+(DO.add?1:0),fh=Math.min(62,300/tot),bw=250,x0=110,G=370,s='<line x1="20" y1="'+G+'" x2="500" y2="'+G+'" stroke="#8F8676" stroke-width="1.5"/>';
+  for(var f=0;f<tot;f++){var yy=G-(f+1)*fh,fut=f>=base,show=!fut||add,lbl='';
+    if(f===0)lbl=par?'Parents':(rent&&base===2?'Rental':'Living');
+    else if(fut)lbl=add?'Children':'Designed for';
+    else if(f===1&&rent&&base>2)lbl='Rental';
+    else if(f===base-1)lbl='Family'+(wfh?' + study':'');
+    else lbl='Family';
+    s+='<rect x="'+x0+'" y="'+yy+'" width="'+bw+'" height="'+fh+'" fill="'+(show?(lbl==='Rental'?'#E8E2D6':lbl==='Parents'?'#F3E6CE':'#FBFAF7'):'none')+'" stroke="'+(show?'#1C2B4F':'#B8AE9C')+'" stroke-width="'+(show?1.4:1)+'"'+(show?'':' stroke-dasharray="5 4"')+' style="transition:fill .4s"/>';
+    s+='<text x="'+(x0+12)+'" y="'+(yy+fh/2+4)+'" font-family="IBM Plex Mono" font-size="11" fill="'+(show?'#1C2B4F':'#9A907E')+'">'+lbl.toUpperCase()+'</text>';}
+  var sh=tot*fh;s+='<rect x="'+(x0+bw-44)+'" y="'+(G-sh)+'" width="34" height="'+sh+'" fill="'+(lift?'#1C2B4F':'none')+'" stroke="'+(DO.lift?'#1C2B4F':'#D8CFBF')+'" stroke-dasharray="'+(lift?'none':'4 3')+'" opacity="'+(DO.lift?1:.5)+'"/>';
+  if(DO.lift)s+='<text x="'+(x0+bw-27)+'" y="'+(G-sh-8)+'" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#5B6274">'+(lift?'LIFT':'SHAFT KEPT')+'</text>';
+  if(DO.rent&&base>=2){var sx=x0+bw+8;s+='<path d="M'+sx+' '+G+' L'+(sx+60)+' '+(G-fh)+'" stroke="'+(rent?'#A9512B':'#D8CFBF')+'" stroke-width="3" fill="none"'+(rent?'':' stroke-dasharray="5 4"')+'/><text x="'+(sx+64)+'" y="'+(G-fh+4)+'" font-family="IBM Plex Mono" font-size="9.5" fill="#5B6274">OWN ENTRANCE</text>';}
+  s+='<text x="20" y="30" font-family="IBM Plex Mono" font-size="11" fill="#5B6274">'+PL.w+' &times; '+PL.d+' &middot; G + '+(base-1)+(DO.add?' &rarr; G + '+base:'')+'</text>';
+  $('#dcSvg').innerHTML=s;$('#dcYrV').textContent='Year '+y;
+  var ev=DEV.filter(function(e){return e[0]<=y&&(!e[1]||DO[e[1]])}).pop();$('#dcEv').innerHTML='<em>Year '+ev[0]+'</em>'+ev[2];
+  $('#dcPr').innerHTML='<div class="dc10-p h"><div>Designed in on day one</div><div>Cost now</div><div>Cost later</div></div>'+DPR.map(function(r){var on=!r[0]||DO[r[0]];return '<div class="dc10-p'+(on?'':' off')+'"><div><b>'+r[1]+'</b><small>'+r[2]+'</small></div><span class="n">'+r[3]+'</span><span class="l">'+r[4]+'</span></div>'}).join('');
+}
+
+/* ---------- v1.10: care clock ---------- */
+var CCT=[[1,'Service the air-conditioners before summer','HVAC'],[2,'Clean the sump and overhead tank','Plumbing'],[3,'Clear terrace outlets and check the waterproofing','Civil'],[4,'Clean the rainwater filter and recharge well','Plumbing'],[4,'Check window and door sealant before the rains','Finishes'],[5,'Test the earth leakage breaker and earthing','Electrical'],[8,'Clean the sump and overhead tank','Plumbing'],[9,'KRS post-monsoon visit: terrace, walls and drains','KRS'],[10,'Termite inspection around the plinth','Pest'],[11,'Look for damp patches after the north-east monsoon','Finishes']];
+var CCC={HVAC:'#6E7C8C',Plumbing:'#2E6A9E',Civil:'#8F5E14',Finishes:'#A9512B',Electrical:'#C98A2B',KRS:'#1C2B4F',Pest:'#2F6B4F'};
+var ccList=[];
+(function(){
+  var sel=$('#ccHo'),n=istNow();for(var i=0;i<30;i++){var d=new Date(n.getFullYear(),n.getMonth()+i,1),o=document.createElement('option');o.value=d.getFullYear()+'-'+d.getMonth();o.textContent=MN[d.getMonth()]+' '+d.getFullYear();sel.appendChild(o)}
+  var d0=new Date(n.getFullYear(),n.getMonth()+10,1);sel.value=d0.getFullYear()+'-'+d0.getMonth();
+  sel.addEventListener('change',ccRender);
+  $('#ccIcs').addEventListener('click',function(){v10Ics('home-care',ccList.slice(0).filter(function(t){return t.d<ccList[0].d.getTime()+730*864e5}).map(function(t){return{d:t.d,s:'Home care: '+t.s,x:t.t+'. From the KRS care calendar for Bengaluru homes.'}}))});
+  ccRender();
+})();
+function ccRender(){
+  var v=$('#ccHo').value.split('-'),h=new Date(+v[0],+v[1],1),cm=istNow().getMonth();
+  ccList=[];for(var y=0;y<3;y++)CCT.forEach(function(t){var d=new Date(h.getFullYear()+y,t[0],10);if(d>=h)ccList.push({d:d,s:t[1],t:t[2]})});
+  ccList.sort(function(a,b){return a.d-b.d});
+  $('#ccL').innerHTML=ccList.slice(0,8).map(function(t){return '<div class="cc-i"><span class="d">'+MN[t.d.getMonth()]+' '+t.d.getFullYear()+'</span><div><b>'+t.s+'</b></div><span class="t" style="color:'+CCC[t.t]+';border-color:'+CCC[t.t]+'">'+t.t+'</span></div>'}).join('');
+  var C=200,R=126,s='';
+  function pt(a,r){var t=(a-90)*Math.PI/180;return[C+r*Math.cos(t),C+r*Math.sin(t)]}
+  function arc(m0,m1,r,col,w){var a=pt(m0*30,r),b=pt(m1*30,r);s+='<path d="M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+' A'+r+' '+r+' 0 '+((m1-m0)>6?1:0)+' 1 '+b[0].toFixed(1)+' '+b[1].toFixed(1)+'" fill="none" stroke="'+col+'" stroke-width="'+w+'"/>'}
+  s+='<circle cx="200" cy="200" r="'+R+'" fill="none" stroke="#E8E2D6" stroke-width="30"/>';
+  arc(5,9,R+22,'#2E6A9E',5);arc(9,12,R+22,'#8FB4D6',5);arc(2,5,R+22,'#E3B061',5);
+  var hm=h.getMonth();arc(hm,hm+1,R,'#D8CFBF',30);arc(cm,cm+1,R-20,'#1C2B4F',3);
+  for(var m=0;m<12;m++){var p=pt(m*30+15,R+42);s+='<text x="'+p[0].toFixed(1)+'" y="'+(p[1]+4).toFixed(1)+'" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" fill="'+(m===cm?'#1C2B4F':'#8F8676')+'">'+MN[m].toUpperCase()+'</text>';var q=pt(m*30,R-15),q2=pt(m*30,R+15);s+='<line x1="'+q[0].toFixed(1)+'" y1="'+q[1].toFixed(1)+'" x2="'+q2[0].toFixed(1)+'" y2="'+q2[1].toFixed(1)+'" stroke="#FBFAF7" stroke-width="2"/>'}
+  var cnt={};CCT.forEach(function(t){var k=t[0];cnt[k]=(cnt[k]||0)+1;var p=pt(t[0]*30+15,R+(cnt[k]===1?-7:9));s+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="6" fill="'+CCC[t[2]]+'"/>'});
+  s+='<text x="200" y="188" text-anchor="middle" font-family="Fraunces,serif" font-size="30" fill="#1C2B4F">'+CCT.length+'</text><text x="200" y="208" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#5B6274">TASKS A YEAR</text><text x="200" y="226" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#8F8676">HANDOVER '+MN[hm].toUpperCase()+'</text>';
+  s+='<g font-family="IBM Plex Mono" font-size="9" fill="#5B6274"><rect x="6" y="390" width="10" height="5" fill="#E3B061"/><text x="20" y="396">HOT, PRE-MONSOON</text><rect x="134" y="390" width="10" height="5" fill="#2E6A9E"/><text x="148" y="396">SOUTH-WEST MONSOON</text><rect x="276" y="390" width="10" height="5" fill="#8FB4D6"/><text x="290" y="396">NORTH-EAST</text></g>';
+  $('#ccSvg').innerHTML=s;
+}
+
+/* ---------- v1.10: wall facts ---------- */
+var WFX={clay:['Fired clay brick, 230 mm','About 420','About 2.0','Heaviest; kilns around the city'],fly:['Fly-ash brick, 230 mm','About 380','About 2.1','Uses power-plant ash'],aac:['AAC block, 200 mm','About 130','About 0.8','Lighter frame, cooler west walls']};
+(function(){
+  var box=document.createElement('div');box.className='wf';box.id='wfT';$('#coStack').parentNode.insertBefore(box,$('#coStack').nextSibling);
+  var _cc=coCalc;coCalc=function(){_cc();wfRender()};
+  $$('#coW button,#coC button,#coS button').forEach(function(b){b.addEventListener('click',wfRender)});
+  wfRender();
+})();
+function wfRender(){
+  var k=['clay','fly','aac'];
+  function cell(i,j){return '<span class="'+(k[j]===CO.w?'on':'')+'">'+WFX[k[j]][i]+'</span>'}
+  $('#wfT').innerHTML='<div class="hd"><span>Wall</span>'+k.map(function(x,j){return cell(0,j)}).join('')+'</div>'+
+    '<div><span>Weight, kg per sq m of wall</span>'+k.map(function(x,j){return cell(1,j)}).join('')+'</div>'+
+    '<div><span>Heat let through, W/m&sup2;K</span>'+k.map(function(x,j){return cell(2,j)}).join('')+'</div>'+
+    '<div><span>In Bengaluru</span>'+k.map(function(x,j){return cell(3,j)}).join('')+'</div>';
+}
+
+/* ---------- v1.10: link to the plot planner ---------- */
+(function(){var _pr=plRender;plRender=function(){_pr();if(typeof cbRender==='function')cbRender();if(typeof dcRender==='function')dcRender()};cbRender();dcRender()})();
 
 /* ---------- v1.2: the journey ---------- */
 var JF=[
